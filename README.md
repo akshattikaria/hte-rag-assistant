@@ -18,7 +18,7 @@ PDF (dte.maharashtra.gov.in)
                           a grounded answer -> UI shows the source docs used
 ```
 
-Embeddings run **locally** (free, offline, no rate limits during your demo).
+Embeddings run **locally** (free, offline, no rate limits).
 OCR and answer generation call the **free** Gemini API tier — not the same
 thing as a paid Google AI Pro subscription.
 
@@ -63,17 +63,16 @@ document's current link, and update the `url` field for that entry in
 
 ## Evaluating and tuning retrieval quality
 
-`eval/test_questions.json` has 25 questions: 21 that should be answerable
-from the corpus (each tagged with which document should be cited, including
-a few that legitimately span two documents) and 4 that deliberately fall
-outside it. **These questions were written from document titles and
-categories, not the actual OCR'd text** - once you've run the pipeline,
+`eval/test_questions.json` has 15 questions: 11 that should be answerable
+from the corpus (each tagged with which document should be cited) and 4 that
+deliberately fall outside it. **These questions were written from document
+titles and categories, not the actual OCR'd text** - once you've run the pipeline,
 skim `eval_report.md` against the real content and fix any question whose
 premise doesn't match what the document actually says.
 
 `python -m eval.run_eval` does three things:
-1. Checks retrieval hit-rate automatically (is the expected doc in the top-5
-   for each in-corpus question?) - printed to your terminal
+1. Checks retrieval hit-rate automatically (is the expected doc in the top 8
+   results for each in-corpus question?) - printed to your terminal
 2. Prints the average "best match" distance for in-corpus vs out-of-corpus
    questions, and suggests a `MAX_DISTANCE` starting point
 3. Writes every question + retrieved sources + generated answer to
@@ -91,18 +90,17 @@ guarantee, so it's worth actually calibrating rather than guessing.
 Other levers, in rough order of impact for this corpus size:
 - **MAX_DISTANCE** (above) - biggest effect on false-positive answers
 - **TOP_K** in `config.py` - lower it (e.g. 3) if answers cite irrelevant
-  extra documents; raise it if a question needing multiple sources (like
-  q19-q21) isn't pulling in all of them
+  extra documents; raise it if a question needing multiple sources isn't
+  pulling in all of them
 - **CHUNK_MAX_CHARS** - most of your circulars are short enough to become
   one chunk already; only relevant if you add longer documents later
 
-## Before your demo
+## Running on another machine
 
-Don't re-run the pipeline live in front of judges — build the index once
-ahead of time and just run `streamlit run app.py`. If you're on a different
-machine for the demo, copy the whole `data/` folder over (it has everything:
-downloaded PDFs, extracted text, and the vector store) so nothing needs to
-touch the internet except the actual Gemini answer calls.
+Build the index once, then just run `streamlit run app.py`. To use a different
+machine, copy the whole `data/` folder over (it has everything: downloaded
+PDFs, extracted text, and the vector store), so only the Gemini answer calls
+need the internet.
 
 ## Project layout
 
