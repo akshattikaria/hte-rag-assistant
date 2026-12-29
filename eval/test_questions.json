@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "type": "in_corpus",
+    "question": "What information do the annexures of the 30 June 2023 unaided institutes GR provide about institute intake?",
+    "expected_doc_ids": ["ug_pg_unaided_institutes_2023"]
+  },
+  {
+    "id": "q02",
+    "type": "in_corpus",
+    "question": "How many NRI, OCI, and PIO seats were allotted for A.Y. 2020-21?",
+    "expected_doc_ids": ["nri_oci_pio_seats_2020_21"]
+  },
+  {
+    "id": "q03",
+    "type": "in_corpus",
+    "question": "Which institutes and courses are listed in the annexures of the October 2020 unaided colleges GR?",
+    "expected_doc_ids": ["unaided_colleges_approved_courses_2020"]
+  },
+  {
+    "id": "q04",
+    "type": "in_corpus",
+    "question": "What is the approved intake for UG and PG courses for A.Y. 2025-26?",
+    "expected_doc_ids": ["ug_pg_intake_approval_2025_26"]
+  },
+  {
+    "id": "q05",
+    "type": "in_corpus",
+    "question": "When do admissions open for the first year B.Planning programme for A.Y. 2024-25?",
+    "expected_doc_ids": ["b_planning_admission_notice_2024_25"]
+  },
+  {
+    "id": "q06",
+    "type": "in_corpus",
+    "question": "How do students register on the NSP web portal?",
+    "expected_doc_ids": ["nsp_portal_user_manual_2024"]
+  },
+  {
+    "id": "q07",
+    "type": "in_corpus",
+    "question": "How does a student create a ticket for the girls fee waiver scheme?",
+    "expected_doc_ids": ["user_manual_fee_waiver_girls_2024"]
+  },
+  {
+    "id": "q08",
+    "type": "in_corpus",
+    "question": "What is pending bio-authentication under the Merit-cum-Means scholarship, and what should institutes do about it?",
+    "expected_doc_ids": ["merit_cum_means_bio_auth_2023"]
+  },
+  {
+    "id": "q09",
+    "type": "in_corpus",
+    "question": "What does the NSP portal bio authentication notification ask institutes to do?",
+    "expected_doc_ids": ["nsp_bio_auth_notification_2023"]
+  },
+  {
+    "id": "q10",
+    "type": "in_corpus",
+    "question": "Which institutes are listed for bio authentication on the NSP portal?",
+    "expected_doc_ids": ["nsp_bio_auth_institute_list_2023"]
+  },
+  {
+    "id": "q11",
+    "type": "in_corpus",
+    "question": "Who was invited to apply for the Principal post at Government College of Engineering, Amravati?",
+    "expected_doc_ids": ["principal_recruitment_gcoe_amravati_2023"]
+  },
+  {
+    "id": "q12",
+    "type": "out_of_corpus",
+    "question": "What is the syllabus for third-year Computer Engineering at DTE-affiliated colleges?",
+    "expected_doc_ids": []
+  },
+  {
+    "id": "q13",
+    "type": "out_of_corpus",
+    "question": "What is the hostel fee structure for engineering students in Maharashtra?",
+    "expected_doc_ids": []
+  },
+  {
+    "id": "q14",
+    "type": "out_of_corpus",
+    "question": "What is the AICTE approval process for opening a new MBBS college?",
+    "expected_doc_ids": []
+  },
+  {
+    "id": "q15",
+    "type": "out_of_corpus",
+    "question": "What is the weather forecast for Mumbai this week?",
+    "expected_doc_ids": []
+  }
+]

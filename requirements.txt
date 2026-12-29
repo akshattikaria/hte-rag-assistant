@@ -1,0 +1,9 @@
+requests
+pymupdf
+pillow
+langdetect
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+streamlit
